@@ -1,8 +1,8 @@
 {
   "version": "1.3.5-5",
-  "generated_at": "2026-12-03T17:10:13.127362+00:00",
-  "static_fingerprint": "ea4d665048350a7999f886102c40afdb63c5b6512d0cf08c1c120d18bcbff4be",
+  "generated_at": "2026-12-03T17:36:00.945401+00:00",
+  "static_fingerprint": "46286db13207677fe3492bad15f8852f0c44959edb446ee183bfc707f325c357",
   "templates_fingerprint": "ba94c27b9497303f5c459ee6d273a903b757994569fe5bdd03111139666bab29",
-  "folder_fingerprint": "4d416df6a085f5181ee62bf266f8b51e96596f3558918985449dd05564375c8a",
-  "manifest_sig": "5d0f609b9b69e193707f46125470abf488767cabbe6ac9409fbd81a78031abd2"
+  "folder_fingerprint": "2d60a1c6d433572a5d88e4ee24063894c018efcf2a061fde038428aac6c23ba8",
+  "manifest_sig": "dad712c14de4f907234ff71ee820d5c929f6c0050fb91680363ab1a6168b4a45"
 }
